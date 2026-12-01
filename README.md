@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="./assets/neural-banner.svg" width="100%" alt="Bharath Krishnan S - AI/ML Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:7c3aed,100:a855f7&height=230&section=header&text=Bharath%20Krishnan%20S&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Developer%20%E2%80%A2%20Python%20Engineer%20%E2%80%A2%20Builder&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Bharath Krishnan S - AI/ML Developer" />
 </p>
 
 <p align="center">
@@ -278,7 +278,7 @@ A web-based market trading interface built with HTML, CSS and JavaScript.
 ## 🏋️ Currently Training
 
 <p align="center">
-  <img src="./assets/training-log.svg" width="100%" alt="Training log" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=22C55E&background=0B1020&center=true&vCenter=true&width=760&height=60&lines=epoch+1%2F4+%E2%96%B8+deep_learning+%28PyTorch+%C2%B7+TensorFlow%29+......+training;epoch+2%2F4+%E2%96%B8+computer_vision+%28OpenCV%29+......+training;epoch+3%2F4+%E2%96%B8+llm_apps+%28RAG+%C2%B7+agents%29+......+exploring;epoch+4%2F4+%E2%96%B8+backend_apis+%28FastAPI+%C2%B7+Flask%29+......+shipping" alt="Training log" />
 </p>
 
 ---
